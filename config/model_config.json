@@ -1,0 +1,59 @@
+{
+    "data_processing": {
+        "window_sizes": [0.5, 1.0, 1.5, 2.0],
+        "overlap_ratios": [0.2, 0.3, 0.4],
+        "min_samples_per_class": 100,
+        "validation_split": 0.2,
+        "test_split": 0.1
+    },
+    "feature_engineering": {
+        "eeg_bands": {
+            "delta": [0.5, 4],
+            "theta": [4, 8],
+            "alpha": [8, 13],
+            "beta": [13, 30],
+            "gamma": [30, 100]
+        },
+        "facial_features": [
+            "micro_expressions",
+            "action_units",
+            "head_pose",
+            "gaze_direction"
+        ],
+        "feature_selection": {
+            "method": "lightgbm_importance",
+            "n_features": 35
+        }
+    },
+    "model": {
+        "architecture": {
+            "type": "hybrid",
+            "cnn_layers": [64, 128, 256],
+            "dense_layers": [512, 256, 128],
+            "dropout_rate": 0.3
+        },
+        "training": {
+            "batch_size": 32,
+            "epochs": 100,
+            "early_stopping_patience": 10,
+            "learning_rate": 0.001
+        },
+        "ensemble": {
+            "n_models": 5,
+            "voting_method": "soft"
+        }
+    },
+    "evaluation": {
+        "metrics": [
+            "accuracy",
+            "precision",
+            "recall",
+            "f1_score",
+            "confusion_matrix"
+        ],
+        "cross_validation": {
+            "n_splits": 5,
+            "shuffle": true
+        }
+    }
+}
