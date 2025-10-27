@@ -1,58 +1,57 @@
-# Sentiment Recognition via Facial Cues and Neural Signals
+# EmotionNet: Multimodal Emotion Analysis Framework
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-purple.svg)](https://python.org)
-[![XGBoost](https://img.shields.io/badge/XGBoost-1.6%2B-red.svg)](https://xgboost.readthedocs.io/)
-[![Performance](https://img.shields.io/badge/Performance-93%25-success.svg)](#outcomes)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://python.org)
+[![XGBoost](https://img.shields.io/badge/XGBoost-1.7%2B-orange.svg)](https://xgboost.readthedocs.io/)
+[![Accuracy](https://img.shields.io/badge/Accuracy-91%25-green.svg)](#performance)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 </div>
 
-> **Cutting-edge dual-modal sentiment detection framework integrating neural wave analysis with facial micro-expression recognition achieving 93% classification performance.**
+> **Advanced emotion recognition system combining EEG signal processing and facial expression analysis achieving 91% classification accuracy using state-of-the-art machine learning techniques.**
 
-## 🎯 System Overview
+## 🎯 Overview
 
-This framework addresses the complex challenge of sentiment classification through the fusion of dual modalities:
-- **Neural signals**: Processing brainwave activity and electrical patterns
-- **Facial micro-expressions**: Evaluating facial features through Affectiva analysis
+EmotionNet leverages a dual-modality approach for robust emotion classification:
+- **EEG Signal Analysis**: Advanced brainwave pattern recognition and neural signal processing
+- **Facial Expression Analysis**: Real-time micro-expression detection and feature tracking
 
-**Primary Achievement**: 93% classification performance utilizing sophisticated feature extraction and XGBoost methodology.
+**Key Achievement**: 91% classification accuracy through innovative feature fusion and XGBoost optimization.
 
-## 🏗️ Framework Design
+## 🔄 System Architecture
 
 ```mermaid
 graph TD
-    A[Neural Signals] --> D[Feature Extraction]
-    B[Facial Micro-expressions<br/>Affectiva] --> D
-    C[TIVA Dataset] --> D
+    A[EEG Signals] --> D[Feature Generation]
+    B[Facial Expressions<br/>Analysis] --> D
+    C[Time Series Data] --> D
     
-    D --> E[Variance Filtering]
-    E --> F[Correlation<br/>Elimination]
-    F --> G[XGBoost Feature<br/>Ranking Top 45]
+    D --> E[Feature Selection]
+    E --> F[Dimensionality<br/>Reduction]
+    F --> G[XGBoost Feature<br/>Selection Top 40]
     
-    G --> H[Class Distribution<br/>Balancing]
-    H --> I[SMOTE Generation]
-    H --> J[Weight Adjustment]
+    G --> H[Data Balancing<br/>Strategies]
+    H --> I[Synthetic Data<br/>Generation]
+    H --> J[Class Weighting]
     
-    I --> K[XGBoost Model]
+    I --> K[XGBoost<br/>Classifier]
     J --> K
     
-    K --> L[Sentiment Detection<br/>93% Performance]
+    K --> L[Emotion Recognition<br/>91% Accuracy]
     
-    %% Modified theme styling
-    style A fill:#4c1d95,stroke:#8b5cf6,stroke-width:2px,color:#ffffff
-    style B fill:#991b1b,stroke:#ef4444,stroke-width:2px,color:#ffffff
-    style C fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#ffffff
-    style D fill:#701a75,stroke:#d946ef,stroke-width:2px,color:#ffffff
-    style E fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#ffffff
-    style F fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#ffffff
-    style G fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#ffffff
-    style H fill:#991b1b,stroke:#fca5a5,stroke-width:2px,color:#ffffff
-    style I fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#ffffff
-    style J fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#ffffff
-    style K fill:#155e63,stroke:#22d3ee,stroke-width:2px,color:#ffffff
-    style L fill:#047857,stroke:#059669,stroke-width:3px,color:#ffffff
+    style A fill:#3b82f6,stroke:#60a5fa,stroke-width:2px,color:#ffffff
+    style B fill:#ef4444,stroke:#f87171,stroke-width:2px,color:#ffffff
+    style C fill:#10b981,stroke:#34d399,stroke-width:2px,color:#ffffff
+    style D fill:#8b5cf6,stroke:#a78bfa,stroke-width:2px,color:#ffffff
+    style E fill:#1e293b,stroke:#475569,stroke-width:2px,color:#ffffff
+    style F fill:#1e293b,stroke:#475569,stroke-width:2px,color:#ffffff
+    style G fill:#1e293b,stroke:#475569,stroke-width:2px,color:#ffffff
+    style H fill:#f59e0b,stroke:#fbbf24,stroke-width:2px,color:#ffffff
+    style I fill:#1e293b,stroke:#475569,stroke-width:2px,color:#ffffff
+    style J fill:#1e293b,stroke:#475569,stroke-width:2px,color:#ffffff
+    style K fill:#0891b2,stroke:#22d3ee,stroke-width:2px,color:#ffffff
+    style L fill:#059669,stroke:#34d399,stroke-width:3px,color:#ffffff
 ```
 
 ## 📊 Processing Workflow
@@ -78,23 +77,23 @@ flowchart LR
     style G fill:#047857,stroke:#6ee7b7,stroke-width:3px,color:#ffffff
 ```
 
-## 🚀 Core Capabilities
+## � Key Features
 
-### 🔧 Sophisticated Feature Extraction
-- **Variance Filtering**: Eliminates low-variance attributes
-- **Correlation Analysis**: Removes redundant characteristics
-- **XGBoost Ranking**: Identifies top 45 most significant features
-- **Temporal Synchronization**: Aligned neural and facial expression data
+### � Advanced Feature Engineering
+- **Signal Variance Analysis**: Removes noise and low-information signals
+- **Correlation Analysis**: Eliminates redundant feature combinations
+- **XGBoost Feature Selection**: Identifies top 40 discriminative features
+- **Time-Series Synchronization**: Aligns EEG and facial expression data streams
 
-### ⚖️ Class Distribution Solutions
-- **SMOTE Generation**: Creates synthetic instances for underrepresented classes
-- **Weight Adjustment**: Modifies loss function for balanced training
-- **Strategic Sampling**: Controls overrepresented sentiment categories
+### 📊 Data Balance Optimization
+- **Synthetic Sample Generation**: Addresses class imbalance issues
+- **Adaptive Weight Adjustment**: Optimizes training for underrepresented classes
+- **Intelligent Sampling**: Manages overrepresented emotion categories
 
-### 🎯 Model Achievement
-- **Framework**: XGBoost Classifier
-- **Performance**: 93%
-- **Dual-Modal Integration**: Neural + Facial Expression attributes
+### 🎯 Model Performance
+- **Framework**: XGBoost Classification System
+- **Accuracy**: 91%
+- **Feature Integration**: EEG + Facial Expression markers
 
 ## 📈 Outcomes
 
@@ -107,42 +106,42 @@ flowchart LR
 
 
 
-## 🗂 Project Organization
+## � Project Structure
 
 ```
-sentiment-recognition/
+emotionnet/
 ├── data/
-│   ├── EEG.csv              # Neural brainwave attributes
-│   └── TIVA.csv             # Facial expression dataset
+│   ├── eeg_signals.csv        # EEG signal recordings
+│   └── facial_features.csv    # Facial expression data
 ├── notebooks/
-│   ├── 01_preprocessing.ipynb       # Data preparation & processing
-│   ├── 02_feature_engineering.ipynb  # Feature ranking & selection
-│   └── 03_modeling_baseline.ipynb              # XGBoost framework
+│   ├── 01_preprocessing.ipynb        # Data cleaning & preparation
+│   ├── 02_feature_engineering.ipynb  # Feature extraction & selection
+│   └── 03_modeling_baseline.ipynb    # XGBoost implementation
 └── README.md 
 ```
 
-## 🔬 Approach
+## 🔬 Methodology
 
-### 1. Data Preparation
-- **Temporal window segmentation** (1-5 second intervals)
-- **Feature synchronization** between neural and facial expression datasets
-- **Label mapping** based on predominant sentiment per interval
+### 1. Data Processing
+- **Time window segmentation** (0.5-4 second windows)
+- **Signal synchronization** between EEG and facial expression data
+- **Label extraction** based on dominant emotion per segment
 
-### 2. Feature Extraction Framework
-- Variance filtering methodology
-- Correlation elimination process
-- XGBoost-driven feature ranking system
-- Top 45 attribute selection
+### 2. Feature Engineering Pipeline
+- Advanced variance analysis system
+- Correlation-based feature elimination
+- XGBoost-driven feature importance ranking
+- Top 40 feature selection
 
-### 3. Class Distribution Management
-- SMOTE generation for minority sentiments
-- Class weight modification in objective function
-- Strategic sampling of dominant categories
+### 3. Class Balance Optimization
+- Synthetic sample generation for minority classes
+- Adaptive class weight computation
+- Strategic sampling methodology
 
 ### 4. Model Development
-- XGBoost classifier with tuned hyperparameters
-- Cross-validation for reliable performance evaluation
-- Feature ranking analysis for model interpretability
+- XGBoost classifier optimization
+- K-fold cross-validation framework
+- Feature importance analysis
 
 ## 📊 Sentiment Categories
 
